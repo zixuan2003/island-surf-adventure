@@ -1,5 +1,9 @@
 # 海岛冲浪大冒险 (Island Surf Adventure)
 
+[![make.fun](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/zixuan2003/island-surf-adventure/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/zixuan2003/island-surf-adventure/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+
 A complete, original open-world island game that plays offline in a desktop
 browser from static files. Entry for the make.fun bounty
 "Make the best open world game".
